@@ -1,4 +1,4 @@
-## 文件夹：
+## 文件夹
 - content 副本任务
 - custom 杂项
 - cut_scene 剧情
@@ -14,7 +14,7 @@
 - transport 以太之光/陆行鸟交通
 - warp 旅馆/永结同心
 
-## 文件：
+## 文件
 - Achievement.csv 成就名
 - AchievementCategory.csv 成就分类
 - AchievementKind.csv 成就分类
