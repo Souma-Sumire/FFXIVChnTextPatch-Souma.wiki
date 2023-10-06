@@ -216,7 +216,7 @@
 - InclusionShop.csv 工票交易
 - InclusionShopCategory.csv 工票交易类别
 - InclusionShopWelcomText.csv 工票交易
-- InstanceContentTextData.csv 工票交易
+- InstanceContentTextData.csv 副本台词
 - Item.csv 道具
 - ItemSearchCategory.csv 道具搜索分类
 - ItemSeries.csv 道具系列
