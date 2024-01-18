@@ -56,6 +56,7 @@
 - BuddyEquip.csv 陆行鸟装备
 - CharaCardBase.csv 铭牌底色
 - CharaCardDecoration.csv 铭牌花纹
+- CharaCardDesignCategory.csv 铭牌分类
 - CharaCardDesignPreset.csv 铭牌预设
 - CharaCardHeader.csv 铭牌顶部装饰
 - CharaCardPlayStyle.csv 游戏风格 (个人信息)
@@ -89,12 +90,13 @@
 - ContentsNoteCategory.csv 挑战笔记分类
 - ContentsTutorial.csv 特殊场景探索
 - ContentsTutorialPage.csv 特殊副本教学详情
-- ContentTalk.csv 副本对话（可能是界面上方的那个）
+- ContentTalk.csv 副本内对话（行会令或特殊副本）
 - ContentType.csv 副本类型
 - ContentUICategory.csv 副本UI分类
 - CraftAction.csv 生产技能
 - CraftLeveTalk.csv 生产理符
 - CraftType.csv 生产配方类型
+- CSBonusTextData.csv 莫古力收集活动
 - CustomTalk.csv 杂项对话
 - DawnMemberUIParam.csv 拂晓成员
 - DeepDungeon.csv 深层迷宫
@@ -144,6 +146,7 @@
 - FCProfile.csv 部队主要活动
 - FCReputation.csv 部队所属军队友好关系等级
 - FCRights.csv 部队功能
+- FGSAddon.csv 糖豆人联动的关卡说明
 - FieldMarker.csv 场景标记
 - FishingSpot.csv 钓鱼相关
 - FishParameter.csv 钓鱼相关
@@ -216,7 +219,7 @@
 - InclusionShop.csv 工票交易
 - InclusionShopCategory.csv 工票交易类别
 - InclusionShopWelcomText.csv 工票交易
-- InstanceContentTextData.csv 副本台词
+- InstanceContentTextData.csv 副本BOSS台词
 - Item.csv 道具
 - ItemSearchCategory.csv 道具搜索分类
 - ItemSeries.csv 道具系列
