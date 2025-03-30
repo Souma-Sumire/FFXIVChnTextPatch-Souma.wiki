@@ -70,6 +70,7 @@
 - CircleActivity 同好会主要活动
 - ClassJob 职业/特职
 - ClassJobCategory 职业/特职分类
+- ClassJobActionUICategory 职业技能分类
 - CollectablesShop 生产肝武商店
 - CollectablesShopItemGroup 生产肝武商店分类
 - ColorFilter 集体动作滤镜
