@@ -355,3 +355,6 @@
 - XPVPGroupActivity PVP战队
 - YardCatalogCategory 家具分类
 - YKW 不明（疑似妖表）
+- CabinetSubCategory 时装服饰
+- EmjCostumeData 版本服饰
+- HousingRenovation 房子风格
