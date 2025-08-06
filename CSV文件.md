@@ -367,3 +367,17 @@
 - WKSMissionText 宇宙探索任务
 - WKSPioneeringTrailString 宇宙探索开拓相关
 - WKSText 宇宙探索
+- ChatBubbleType 聊天气泡类型
+- CuttingGrass 未知（CuttingGrass）
+- DeepDungeon4GimmickEffectTransient 7.0死宫相关
+- EventTutorial 任务事件相关
+- EventTutorialPage 任务事件相关教学
+- HalloweenNpcSelect 万圣节NPC
+- LiveMinigames 小游戏
+- Platform 游玩平台
+- TofuBg 未知（TofuBg）
+- ValentionSweetsMaterial 未知（ValentionSweetsMaterial）
+- ValentionSweetsPecipe 未知（ValentionSweetsPecipe）
+- WKSNextPlanetGuidance 宇宙探索下一个星球提示
+- WKSPlanetSelect 宇宙探索选择星球
+- WKSPraiseUI 宇宙探索相关界面
