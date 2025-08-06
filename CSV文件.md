@@ -377,7 +377,7 @@
 - Platform 游玩平台
 - TofuBg 未知（TofuBg）
 - ValentionSweetsMaterial 未知（ValentionSweetsMaterial）
-- ValentionSweetsPecipe 未知（ValentionSweetsPecipe）
+- ValentionSweetsRecipe 未知（ValentionSweetsRecipe）
 - WKSNextPlanetGuidance 宇宙探索下一个星球提示
 - WKSPlanetSelect 宇宙探索选择星球
 - WKSPraiseUI 宇宙探索相关界面
