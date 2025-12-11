@@ -1,7 +1,7 @@
 一、环境准备
 - [Node.js（LTS 版本）](https://nodejs.org/en/download)
-- [pnpm 包管理器](https://pnpm.io/zh/installation)
-- [FFXIV_Explorer](https://github.com/goaaats/ffxiv-explorer-fork/releases)
+- [pnpm 包管理器](https://pnpm.io/zh/installation#%E4%BD%BF%E7%94%A8-npm)
+- [FFXIV_Explorer](https://github.com/Souma-Sumire/ffxiv-explorer-fork/releases)
 - 克隆本项目到本地
 - 本地项目中运行命令 `pnpm i` 安装依赖
 
