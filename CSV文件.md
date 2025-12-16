@@ -360,6 +360,9 @@
 - HousingRenovation 房子风格
 - MKDLore 新月岛探索记录
 - MKDSupportJob 新月岛辅助职业
+- MKDRelicGrowth2Category 新月岛遗物？分类
+- MKDRelicGrowth2ContentList 新月岛遗物？挑战笔记？
+- MKDRelicGrowth2Monster 新月岛遗物？怪物
 - WKSCosmoToolName 宇宙探索工具
 - WKSEmergencyInfoText 宇宙探索机制
 - WKSFateControl 宇宙探索FATE
