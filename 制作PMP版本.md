@@ -20,3 +20,9 @@
 1. 若想打包成 `pmp` 文件，直接压缩 `Chinese Text Patch` 文件夹为 zip / rar 文件，然后修改后缀名为 `pmp` 即可
 
 若同一个游戏版本内迭代小 mod 版本，则可以跳过 hashPaths 相关的步骤
+
+三、加载Mod
+1. 加载 Mod 前需要开启 Penumbra 的 `Wait for Plugins on Startup` 选项，若手动加载 pmp 文件则建议取消勾选 `Auto Deduplicate on Import`。
+<img width="479" height="632" alt="image" src="https://github.com/user-attachments/assets/e12ec5e5-bf63-425b-a0c8-a143aeaf30f9" />
+
+2. 第一次启用 Mod 后需要重启一次游戏方可正常生效。
