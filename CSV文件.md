@@ -344,8 +344,14 @@
 - TripleTriadCardType 九宫幻卡类型
 - TripleTriadCompetition 九宫幻卡大赛
 - TripleTriadRule 九宫幻卡规则
+- TofuEditParam 战术板相关
+- TofuObject 战术板相关
+- TofuObjectCategory 战术板相关
+- TofuPreset 战术板相关
+- TofuPresetCategory 战术板相关
 - VVDNotebookContents 多变迷宫故事
 - VVDNotebookSeries 多变迷宫系列
+- VVDVoteRouteLabel 7.4深读 选关文本
 - Warp 移动点
 - WarpLogic 移动点
 - Weather 天气
